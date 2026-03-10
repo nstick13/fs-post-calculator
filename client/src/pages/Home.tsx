@@ -300,6 +300,24 @@ export default function Home() {
           </div>
         </div>
       </main>
+      <footer className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 pb-10">
+        <div className="text-center text-xs text-slate-400 space-y-3">
+          <div className="flex justify-center">
+            <a
+              href="https://buymeacoffee.com/workingmannate"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-lg bg-yellow-300 px-4 py-2 text-sm font-semibold text-black shadow-sm hover:bg-yellow-400 transition-colors"
+            >
+              ☕ Buy me a coffee
+            </a>
+          </div>
+          <p>© Nate T Great {new Date().getFullYear()}. All rights reserved.</p>
+          <p>
+            This calculator provides estimates only and is not an official U.S. Government compensation tool.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 }
