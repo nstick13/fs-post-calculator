@@ -1,11 +1,12 @@
 import { useState, useMemo } from "react";
 import { useCompensationData } from "@/hooks/use-data";
-import { MultiSelect } from "@/components/MultiSelect";
+import { PostSearchInput } from "@/components/PostSearchInput";
+import { Post } from "@shared/schema";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Calculator, TrendingUp, AlertCircle, Loader2, DollarSign } from "lucide-react";
+import { MapPin, Calculator, TrendingUp, AlertCircle, Loader2 } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 // Formatting helpers
@@ -21,7 +22,7 @@ export default function Home() {
   const [grade, setGrade] = useState<number>(1);
   const [step, setStep] = useState<number>(1);
   const [familySize, setFamilySize] = useState<number>(1);
-  const [selectedPostKeys, setSelectedPostKeys] = useState<string[]>([]);
+  const [selectedPosts, setSelectedPosts] = useState<Post[]>([]);
   const [sortBy, setSortBy] = useState<'asc' | 'desc'>('desc');
 
   // Compute calculated values
@@ -44,10 +45,7 @@ export default function Home() {
     const spendable_income = Number(spendableRow[spendableKey]) || 0;
 
     // 3. Calculate for each selected post
-    const postResults = selectedPostKeys.map(key => {
-      const post = data.posts.find(p => p.key === key);
-      if (!post) return null;
-
+    const postResults = selectedPosts.map(post => {
       const hardship_dollar = base_salary * post.hardship;
       const cola_dollar = spendable_income * post.cola;
       const allowance_total = hardship_dollar + cola_dollar;
@@ -69,22 +67,20 @@ export default function Home() {
     });
 
     return postResults;
-  }, [data, grade, step, familySize, selectedPostKeys, sortBy]);
-
-  // Derived options for the dropdown
-  const postOptions = useMemo(() => {
-    if (!data) return [];
-    return data.posts.map(p => ({
-      label: p.post,
-      value: p.key,
-      description: p.country
-    })).sort((a, b) => a.label.localeCompare(b.label));
-  }, [data]);
+  }, [data, grade, step, familySize, selectedPosts, sortBy]);
 
   const activeSalary = useMemo(() => {
     if (!data) return null;
     return data.fspay.find(r => r.grade === grade && r.step === step);
   }, [data, grade, step]);
+
+  const handleSelectPost = (post: Post) => {
+    setSelectedPosts(prev => [...prev, post]);
+  };
+
+  const handleDeselectPost = (key: string) => {
+    setSelectedPosts(prev => prev.filter(p => p.key !== key));
+  };
 
   if (isLoading) {
     return (
@@ -208,16 +204,12 @@ export default function Home() {
               <CardContent className="pt-6">
                 
                 <div className="mb-6">
-                  <MultiSelect
-                    options={postOptions}
-                    selectedValues={selectedPostKeys}
-                    onSelect={setSelectedPostKeys}
-                    placeholder="Search and select posts to compare..."
+                  <PostSearchInput
+                    selectedPosts={selectedPosts}
+                    onSelectPost={handleSelectPost}
+                    onDeselectPost={handleDeselectPost}
                     maxSelected={8}
                   />
-                  <div className="mt-2 text-xs text-slate-400 font-medium">
-                    {selectedPostKeys.length}/8 posts selected
-                  </div>
                 </div>
 
                 <div className="rounded-xl border border-slate-200 overflow-hidden shadow-sm bg-white">
