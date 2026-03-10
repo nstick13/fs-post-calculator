@@ -123,7 +123,6 @@ export default function Home() {
           </div>
         </div>
       </header>
-
       <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 space-y-8">
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -136,7 +135,7 @@ export default function Home() {
                   <TrendingUp className="w-5 h-5 text-slate-400" />
                   Your Profile
                 </CardTitle>
-                <CardDescription>Enter your grade, step, and family size</CardDescription>
+                <CardDescription>Enter your grade, step, and family size, including yourself</CardDescription>
               </CardHeader>
               <CardContent className="pt-6 space-y-5">
                 <div className="space-y-2">
