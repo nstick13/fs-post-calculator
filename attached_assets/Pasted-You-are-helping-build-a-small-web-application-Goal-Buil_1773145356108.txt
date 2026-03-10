@@ -1,0 +1,145 @@
+You are helping build a small web application.
+
+Goal: Build a "Foreign Service Post Compensation Calculator" for U.S. Foreign Service Officers comparing potential bid posts.
+
+This is a client-side web tool (HTML + JavaScript). No backend is required.
+
+The tool loads three CSV files and performs calculations in the browser.
+
+DATA FILES
+
+1. fspay.csv
+
+Columns:
+grade
+step
+base_salary
+overseas_salary
+
+Example row:
+2,5,115262,141334
+
+2. posts.csv
+
+Columns:
+key
+country
+post
+hardship
+cola
+
+Example row:
+ethiopia|addis ababa,Ethiopia,Addis Ababa,0.30,0.12
+
+Notes:
+
+* hardship and cola are decimal values (0.30 not 30%)
+* key is unique
+
+3. spendable_income.csv
+
+Columns:
+salary_floor
+fs1
+fs2
+fs3
+fs4
+fs5
+fs6
+
+Example row:
+112000,39700,44600,49600,52000,57000,59500
+
+Meaning:
+If base salary is >= salary_floor, use that row.
+fs1–fs6 correspond to family size.
+
+CALCULATION LOGIC
+
+User inputs:
+
+* Grade (1–9)
+* Step (1–14)
+* Family Size (1–6)
+* Up to 8 posts selected from posts.csv
+
+Steps:
+
+1. Lookup base_salary and overseas_salary using grade + step.
+
+2. Lookup spendable income:
+   Find the largest salary_floor that is <= base_salary.
+
+Then select the column fs{family_size}.
+
+Example:
+base_salary = 115262
+family_size = 3
+
+Correct row = salary_floor 112000
+Spendable income = fs3 = 49600
+
+3. Hardship calculation:
+
+hardship_dollars = base_salary * hardship_rate
+
+4. COLA calculation:
+
+cola_dollars = spendable_income * cola_rate
+
+Important:
+COLA uses spendable income, NOT salary.
+
+5. Total estimated compensation:
+
+total_comp =
+overseas_salary
+
+* hardship_dollars
+* cola_dollars
+
+USER INTERFACE
+
+The page should include:
+
+Inputs:
+
+* Grade dropdown (1–9)
+* Step dropdown (1–14)
+* Family size dropdown (1–6)
+* Post selector allowing multiple selections
+
+Output table:
+
+Post
+Country
+Hardship %
+Hardship $
+COLA %
+COLA $
+Estimated Total Compensation
+
+Results should be sortable by Estimated Total.
+
+TECHNICAL REQUIREMENTS
+
+* Load CSV files using fetch()
+* Parse CSV into JavaScript objects
+* No server or database required
+* All calculations occur in JavaScript
+* The tool should support ~800 posts in the posts dataset
+* The UI should remain fast
+
+BONUS (if easy)
+
+Add a column:
+
+Allowance Total =
+hardship_dollars + cola_dollars
+
+This helps compare how much compensation is allowances.
+
+Deliverables:
+index.html
+script.js
+basic styling optional
