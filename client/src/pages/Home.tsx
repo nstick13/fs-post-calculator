@@ -6,7 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Calculator, TrendingUp, AlertCircle, Loader2 } from "lucide-react";
+import { MapPin, Calculator, TrendingUp, AlertCircle, Loader2, Info } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 // Formatting helpers
@@ -119,6 +119,7 @@ export default function Home() {
                 Foreign Service Pay
               </h1>
               <p className="text-sm font-medium text-slate-500">Post Compensation Calculator</p>
+              <p className="text-xs text-slate-400 mt-0.5">Allowances updated: March 2026</p>
             </div>
           </div>
         </div>
@@ -129,7 +130,7 @@ export default function Home() {
           
           {/* Controls Section */}
           <div className="lg:col-span-4 space-y-6">
-            <Card className="shadow-lg shadow-slate-200/50 border-slate-200/60 rounded-2xl overflow-hidden">
+            <Card className="shadow-lg shadow-slate-200/50 border-slate-200/60 rounded-2xl overflow-visible">
               <CardHeader className="bg-slate-50/50 border-b border-slate-100 pb-5">
                 <CardTitle className="flex items-center gap-2 text-lg">
                   <TrendingUp className="w-5 h-5 text-slate-400" />
@@ -181,9 +182,21 @@ export default function Home() {
                 </div>
                 
                 {activeSalary && (
-                  <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-sm font-medium text-slate-500">Base Salary</span>
-                    <span className="text-lg font-bold text-slate-800">{formatUSD(activeSalary.base_salary)}</span>
+                  <div className="mt-6 pt-5 border-t border-slate-100">
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="flex items-center gap-1.5">
+                        <span className="text-sm font-medium text-slate-500">Base Salary</span>
+                        <details className="relative inline-flex items-center">
+                          <summary className="list-none cursor-pointer text-slate-400 hover:text-slate-600 marker:hidden">
+                            <Info className="w-3.5 h-3.5" />
+                          </summary>
+                          <div className="absolute bottom-full left-1/2 z-20 mb-2 w-64 -translate-x-1/2 rounded-lg bg-slate-100 border border-slate-200 px-3 py-2 text-xs font-normal leading-relaxed text-slate-800 shadow-md">
+                            Base Salary, not Overseas Comparability Pay, is used to calculate COLA.
+                          </div>
+                        </details>
+                      </div>
+                      <span className="text-lg font-bold text-slate-800">{formatUSD(activeSalary.base_salary)}</span>
+                    </div>
                   </div>
                 )}
               </CardContent>
@@ -215,6 +228,7 @@ export default function Home() {
                   <Table>
                     <TableHeader className="bg-slate-50">
                       <TableRow className="hover:bg-transparent">
+                        <TableHead className="w-12 text-center font-semibold text-slate-700">#</TableHead>
                         <TableHead className="font-semibold text-slate-700 h-12">Location</TableHead>
                         <TableHead className="text-right font-semibold text-slate-700">Hardship</TableHead>
                         <TableHead className="text-right font-semibold text-slate-700">COLA</TableHead>
@@ -235,7 +249,7 @@ export default function Home() {
                     <TableBody>
                       {results.length === 0 ? (
                         <TableRow>
-                          <TableCell colSpan={5} className="h-48 text-center text-slate-500">
+                          <TableCell colSpan={6} className="h-48 text-center text-slate-500">
                             <div className="flex flex-col items-center justify-center gap-2">
                               <MapPin className="h-8 w-8 text-slate-200" />
                               <p>Select posts above to see comparison</p>
@@ -245,6 +259,7 @@ export default function Home() {
                       ) : (
                         results.map((row, i) => (
                           <TableRow key={row!.post.key} className="hover:bg-slate-50/80 transition-colors">
+                            <TableCell className="text-center font-semibold text-slate-500">{i + 1}</TableCell>
                             <TableCell className="font-medium text-slate-900">
                               <div className="flex flex-col">
                                 <span>{row!.post.post}</span>
@@ -277,6 +292,9 @@ export default function Home() {
                     </TableBody>
                   </Table>
                 </div>
+                <p className="mt-4 text-xs text-slate-400 leading-relaxed">
+                  Your Estimated Total is based on the Hardship, COLA and the Overseas Comparability Pay.
+                </p>
               </CardContent>
             </Card>
           </div>

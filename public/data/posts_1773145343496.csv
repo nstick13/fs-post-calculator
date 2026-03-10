@@ -1,0 +1,792 @@
+﻿post_id,Country,Post,Hardship,COLA
+afghanistan_kabul,AFGHANISTAN,Kabul,0.35,0
+afghanistan_other,AFGHANISTAN,Other,0.35,0
+albania_other,ALBANIA,Other,0.2,0.6
+albania_tirana,ALBANIA,Tirana,0.2,0.6
+algeria_algiers,ALGERIA,Algiers,0.25,0
+algeria_other,ALGERIA,Other,0.25,0
+angola_luanda,ANGOLA,Luanda,0.25,0.25
+angola_other,ANGOLA,Other,0.3,0.25
+antarctic_region_posts_antarctic_region_posts,ANTARCTIC REGION POSTS,Antarctic Region Posts,0.25,0
+antigua_and_barbuda_antigua_and_barbuda,ANTIGUA AND BARBUDA,Antigua and Barbuda,0,0.42
+antigua_and_barbuda_st._johns,ANTIGUA AND BARBUDA,St. Johns,0,0.42
+arctic_circle_posts_arctic_circle_posts,ARCTIC CIRCLE POSTS,Arctic Circle Posts,0.25,0
+argentina_buenos_aires,ARGENTINA,Buenos Aires,0.1,0.1
+argentina_other,ARGENTINA,Other,0,0.1
+armenia_other,ARMENIA,Other,0.15,0.3
+armenia_yerevan,ARMENIA,Yerevan,0.15,0.3
+aruba_oranjestad,Aruba,Oranjestad,0.05,0.3
+aruba_other,Aruba,Other,0.05,0.3
+australia_adelaide,AUSTRALIA,Adelaide,0,0.3
+australia_alice_springs,AUSTRALIA,Alice Springs,0.2,0.35
+australia_amberley_raaf_base,AUSTRALIA,Amberley RAAF Base,0,0.35
+australia_bendigo,AUSTRALIA,Bendigo,0,0.35
+australia_brisbane,AUSTRALIA,Brisbane,0,0.35
+australia_canberra,AUSTRALIA,Canberra,0,0.3
+"australia_darwin,_northern_territory",AUSTRALIA,"Darwin, Northern Territory",0,0.35
+australia_garden_island,AUSTRALIA,Garden Island,0,0.3
+australia_geraldton,AUSTRALIA,Geraldton,0,0.35
+australia_gold_coast,AUSTRALIA,Gold Coast,0,0.35
+australia_melbourne,AUSTRALIA,Melbourne,0,0.35
+"australia_newcastle,_nsw",AUSTRALIA,"Newcastle, NSW",0,0.35
+australia_nowra,AUSTRALIA,Nowra,0,0.3
+australia_oakey,AUSTRALIA,Oakey,0,0.35
+australia_other,AUSTRALIA,Other,0,0.25
+australia_perth,AUSTRALIA,Perth,0,0.3
+"australia_richmond,_nsw",AUSTRALIA,"Richmond, NSW",0,0.35
+australia_rockingham,AUSTRALIA,Rockingham,0,0.3
+australia_sydney,AUSTRALIA,Sydney,0,0.35
+australia_toowoomba,AUSTRALIA,Toowoomba,0,0.35
+australia_townsville,AUSTRALIA,Townsville,0,0.35
+"australia_walkerville,_s.a.",AUSTRALIA,"Walkerville, S.A.",0,0.3
+australia_williamtown,AUSTRALIA,Williamtown,0,0.25
+australia_wollongong,AUSTRALIA,Wollongong,0,0.3
+austria_other,AUSTRIA,Other,0,0.6
+austria_vienna,AUSTRIA,Vienna,0,0.6
+azerbaijan_baku,AZERBAIJAN,Baku,0.2,0.05
+azerbaijan_other,AZERBAIJAN,Other,0.2,0.05
+"bahamas,_the_andros_island","Bahamas, The",Andros Island,0.05,0
+"bahamas,_the_grand_bahama_island","Bahamas, The",Grand Bahama Island,0.05,0.42
+"bahamas,_the_nassau","Bahamas, The",Nassau,0.05,0.42
+"bahamas,_the_other","Bahamas, The",Other,0.05,0
+bahrain_bahrain,BAHRAIN,Bahrain,0.15,0.05
+bangladesh_dhaka,BANGLADESH,Dhaka,0.35,0
+bangladesh_other,BANGLADESH,Other,0.35,0
+barbados_barbados,BARBADOS,Barbados,0.05,0.5
+belarus_minsk,BELARUS,Minsk,0.2,0
+belarus_other,BELARUS,Other,0.2,0
+belgium_antwerp,BELGIUM,Antwerp,0,0.5
+belgium_bertrix,BELGIUM,Bertrix,0,0.5
+belgium_brussels,BELGIUM,Brussels,0,0.5
+belgium_florennes,BELGIUM,Florennes,0,0.5
+belgium_gosselies,BELGIUM,Gosselies,0,0.5
+belgium_henri-chapelle,BELGIUM,Henri-Chapelle,0,0.5
+belgium_herstal,BELGIUM,Herstal,0,0.5
+belgium_hoogbuul,BELGIUM,Hoogbuul,0,0.5
+belgium_kleine_brogel,BELGIUM,Kleine Brogel,0,0.5
+belgium_mons,BELGIUM,Mons,0,0.5
+belgium_neuville-en-condroz,BELGIUM,Neuville-en-Condroz,0,0.5
+belgium_other,BELGIUM,Other,0,0.5
+belgium_shape/chievres,BELGIUM,SHAPE/Chievres,0,0.5
+belgium_waereghem,BELGIUM,Waereghem,0,0.5
+belgium_zutendaal,BELGIUM,Zutendaal,0,0.5
+belize_belmopan,BELIZE,Belmopan,0.25,0.42
+belize_other,BELIZE,Other,0.25,0.42
+benin_cotonou,BENIN,Cotonou,0.3,0.25
+benin_other,BENIN,Other,0.35,0.25
+bermuda_bermuda,BERMUDA,Bermuda,0.1,0.8
+bolivia_cochabamba,BOLIVIA,Cochabamba,0,0
+bolivia_la_paz,BOLIVIA,La Paz,0.2,0
+bolivia_other,BOLIVIA,Other,0.2,0
+bolivia_santa_cruz,BOLIVIA,Santa Cruz,0,0
+"bonaire,_sint_eustatius,_and_saba_bonaire,_sint_eustatius,_and_saba","Bonaire, Sint Eustatius, and Saba","Bonaire, Sint Eustatius, and Saba",0,0.1
+bosnia_and_herzegovina_banja_luka,Bosnia and Herzegovina,Banja Luka,0.25,0.05
+bosnia_and_herzegovina_other,Bosnia and Herzegovina,Other,0.15,0.05
+bosnia_and_herzegovina_sarajevo,Bosnia and Herzegovina,Sarajevo,0.15,0.05
+botswana_gaborone,BOTSWANA,Gaborone,0.2,0
+botswana_other,BOTSWANA,Other,0.2,0
+botswana_selebi_phikwe,BOTSWANA,Selebi Phikwe,0.1,0
+brazil_belo_horizonte,BRAZIL,Belo Horizonte,0.1,0
+brazil_brasilia,BRAZIL,Brasilia,0.1,0
+brazil_campinas,BRAZIL,Campinas,0,0
+brazil_fortaleza,BRAZIL,Fortaleza,0,0
+brazil_maranhao_mato_grosso_&_do_sul,BRAZIL,Maranhao Mato Grosso & Do Sul,0.1,0
+brazil_other,BRAZIL,Other,0.1,0
+brazil_porto_alegre,BRAZIL,Porto Alegre,0.1,0
+"brazil_recife,_pernambuco",BRAZIL,"Recife, Pernambuco",0.2,0
+brazil_rio_de_janeiro,BRAZIL,Rio de Janeiro,0.1,0.05
+brazil_sao_paulo,BRAZIL,Sao Paulo,0.1,0.05
+brunei_bandar_seri_begawan,BRUNEI,Bandar Seri Begawan,0.15,0.05
+brunei_other,BRUNEI,Other,0.15,0.05
+bulgaria_other,BULGARIA,Other,0.05,0.25
+bulgaria_sofia,BULGARIA,Sofia,0.05,0.25
+burkina_faso_other,BURKINA FASO,Other,0.25,0.5
+burkina_faso_ouagadougou,BURKINA FASO,Ouagadougou,0.25,0.5
+burma_other,BURMA,Other,0.2,0
+burma_rangoon,BURMA,Rangoon,0.2,0
+burundi_bujumbura,BURUNDI,Bujumbura,0.3,0.42
+burundi_other,BURUNDI,Other,0.3,0.42
+cabo_verde_other,CABO VERDE,Other,0.3,0.05
+cabo_verde_praia,CABO VERDE,Praia,0.3,0.05
+cambodia_other,CAMBODIA,Other,0.25,0.15
+cambodia_phnom_penh,CAMBODIA,Phnom Penh,0.25,0.15
+cameroon_douala,CAMEROON,Douala,0.25,0.5
+cameroon_other,CAMEROON,Other,0.25,0.5
+cameroon_yaounde,CAMEROON,Yaounde,0.25,0.5
+canada_amherstburg,CANADA,Amherstburg,0,0.25
+canada_argentia,CANADA,Argentia,0,0.2
+canada_calgary,CANADA,Calgary,0,0.15
+canada_dartmouth,CANADA,Dartmouth,0,0.2
+canada_edmonton,CANADA,Edmonton,0,0.15
+canada_halifax,CANADA,Halifax,0,0.2
+canada_kingston,CANADA,Kingston,0,0
+canada_kingsville,CANADA,Kingsville,0,0.15
+"canada_london,_ontario",CANADA,"London, Ontario",0,0.25
+canada_montreal,CANADA,Montreal,0,0.25
+canada_nanoose_bay,CANADA,Nanoose Bay,0,0.3
+canada_north_bay_canadian_forces_base,CANADA,North Bay Canadian Forces Base,0,0.25
+canada_other,CANADA,Other,0,0.25
+canada_ottawa,CANADA,Ottawa,0,0.25
+canada_prince_rupert,CANADA,Prince Rupert,0,0.15
+canada_quebec,CANADA,Quebec,0,0.25
+canada_toronto,CANADA,Toronto,0,0.25
+canada_vancouver,CANADA,Vancouver,0,0.3
+canada_victoria,CANADA,Victoria,0,0.3
+canada_windsor,CANADA,Windsor,0,0
+canada_winnipeg,CANADA,Winnipeg,0,0.2
+central_african_republic_bangui,CENTRAL AFRICAN REPUBLIC,Bangui,0.35,1.3
+central_african_republic_other,CENTRAL AFRICAN REPUBLIC,Other,0.35,1.3
+chad_ndjamena,CHAD,Ndjamena,0.35,0.6
+chad_other,CHAD,Other,0.35,0.6
+chagos_archipelago_diego_garcia,CHAGOS ARCHIPELAGO,Diego Garcia,0.1,0
+chile_other,CHILE,Other,0.05,0.2
+chile_santiago,CHILE,Santiago,0.05,0.2
+china_beijing,CHINA,Beijing,0.2,0.35
+china_chengdu,CHINA,Chengdu,0.2,0.15
+china_guangzhou,CHINA,Guangzhou,0.2,0.3
+china_kunming,CHINA,Kunming,0,0
+china_nanjing,CHINA,Nanjing,0.25,0
+china_other,CHINA,Other,0.25,0.15
+china_shanghai,CHINA,Shanghai,0.15,0.42
+china_shenyang,CHINA,Shenyang,0.25,0.3
+china_wuhan,CHINA,Wuhan,0.25,0.15
+colombia_barranquilla,COLOMBIA,Barranquilla,0.15,0.05
+colombia_bogota,COLOMBIA,Bogota,0.15,0.05
+colombia_cartagena,COLOMBIA,Cartagena,0.15,0.05
+colombia_other,COLOMBIA,Other,0.15,0.05
+comoros_moroni,COMOROS,Moroni,0,0
+costa_rica_other,COSTA RICA,Other,0.05,0.25
+costa_rica_san_jose,COSTA RICA,San Jose,0,0.25
+cote_d'ivoire_abidjan,COTE D'IVOIRE,Abidjan,0.25,0.6
+cote_d'ivoire_other,COTE D'IVOIRE,Other,0.3,0.6
+croatia_other,CROATIA,Other,0,0.25
+croatia_zagreb,CROATIA,Zagreb,0,0.25
+cuba_guantanamo_bay,CUBA,Guantanamo Bay,0.1,0
+cuba_havana,CUBA,Havana,0.35,0.7
+cuba_other,CUBA,Other,0.1,0
+curacao_curacao,Curacao,Curacao,0.05,0.15
+cyprus_nicosia,CYPRUS,Nicosia,0,0.15
+cyprus_other,CYPRUS,Other,0,0.15
+czechia_other,Czechia,Other,0,0.42
+czechia_prague,Czechia,Prague,0,0.42
+dem._people's_republic_of_korea_other,DEM. PEOPLE'S REPUBLIC OF KOREA,Other,0,0
+dem._people's_republic_of_korea_pyongyang,DEM. PEOPLE'S REPUBLIC OF KOREA,Pyongyang,0,0
+democratic_republic_of_the_congo_kinshasa,DEMOCRATIC REPUBLIC OF THE CONGO,Kinshasa,0.3,1.1
+democratic_republic_of_the_congo_other,DEMOCRATIC REPUBLIC OF THE CONGO,Other,0.3,1
+denmark_copenhagen,DENMARK,Copenhagen,0,0.6
+denmark_other,DENMARK,Other,0,0.6
+djibouti_djibouti_city,DJIBOUTI,Djibouti City,0.25,0.5
+djibouti_other,DJIBOUTI,Other,0.25,0.5
+dominican_republic_other,DOMINICAN REPUBLIC,Other,0.15,0
+dominican_republic_santo_domingo,DOMINICAN REPUBLIC,Santo Domingo,0.15,0
+dutch_caribbean_other,Dutch Caribbean,Other,0,0.1
+ecuador_guayaquil,ECUADOR,Guayaquil,0.2,0.05
+ecuador_other,ECUADOR,Other,0.15,0.15
+ecuador_quito,ECUADOR,Quito,0.15,0.15
+egypt_alexandria,EGYPT,Alexandria,0.2,0
+egypt_cairo,EGYPT,Cairo,0.25,0
+egypt_other,EGYPT,Other,0.2,0
+el_salvador_other,EL SALVADOR,Other,0.15,0
+el_salvador_san_salvador,EL SALVADOR,San Salvador,0.15,0
+equatorial_guinea_malabo,EQUATORIAL GUINEA,Malabo,0.3,0.6
+equatorial_guinea_other,EQUATORIAL GUINEA,Other,0.3,0.6
+eritrea_asmara,ERITREA,Asmara,0.35,1.3
+eritrea_other,ERITREA,Other,0.35,1.3
+estonia_other,ESTONIA,Other,0.05,0.3
+estonia_tallinn,ESTONIA,Tallinn,0.05,0.3
+eswatini_mbabane,ESWATINI,Mbabane,0.15,0
+eswatini_other,ESWATINI,Other,0.15,0
+ethiopia_addis_ababa,ETHIOPIA,Addis Ababa,0.3,0
+ethiopia_other,ETHIOPIA,Other,0.35,0
+fiji_other,FIJI,Other,0.25,0.1
+fiji_suva,FIJI,Suva,0.25,0.1
+finland_helsinki,FINLAND,Helsinki,0,0.6
+finland_other,FINLAND,Other,0,0.5
+france_belleau,FRANCE,Belleau,0,0.42
+france_bony,FRANCE,Bony,0,0.42
+france_draguignan,FRANCE,Draguignan,0,0.42
+france_epinal,FRANCE,Epinal,0,0.42
+france_fere_en_tardenois,FRANCE,Fere en Tardenois,0,0.42
+france_fontainebleau,FRANCE,Fontainebleau,0,0.5
+france_garches,FRANCE,Garches,0,0.5
+france_le_havre,FRANCE,Le Havre,0,0.42
+france_lyon,FRANCE,Lyon,0,0.42
+france_marseille,FRANCE,Marseille,0,0.42
+france_montpellier,FRANCE,Montpellier,0,0.42
+france_other,FRANCE,Other,0,0.42
+france_paris,FRANCE,Paris,0,0.5
+france_romagne-sous-montfaucon,FRANCE,Romagne-sous-Montfaucon,0,0.42
+france_sevres,FRANCE,Sevres,0,0.5
+france_st._avold,FRANCE,St. Avold,0,0.42
+france_st._james,FRANCE,St. James,0,0.42
+france_st._laurent,FRANCE,St. Laurent,0,0.42
+france_st._mihiel,FRANCE,St. Mihiel,0,0.42
+france_strasbourg,FRANCE,Strasbourg,0,0.5
+france_suresnes,FRANCE,Suresnes,0,0.5
+france_versailles,FRANCE,Versailles,0,0.5
+gabon_libreville,GABON,Libreville,0.2,0.8
+gabon_other,GABON,Other,0.25,0.8
+"gambia,_the_banjul","Gambia, The",Banjul,0.25,0
+"gambia,_the_other","Gambia, The",Other,0.25,0
+georgia_other,GEORGIA,Other,0.15,0.05
+georgia_tbilisi,GEORGIA,Tbilisi,0.15,0.05
+germany_augsburg,GERMANY,Augsburg,0,0.42
+germany_babenhausen,GERMANY,Babenhausen,0,0.42
+germany_bad_aibling,GERMANY,Bad Aibling,0,0.42
+germany_bad_kreuznach,GERMANY,Bad Kreuznach,0,0.42
+germany_bad_nauheim,GERMANY,Bad Nauheim,0,0.42
+germany_baumholder,GERMANY,Baumholder,0,0.42
+germany_berchtesgaden,GERMANY,Berchtesgaden,0,0.42
+germany_berlin,GERMANY,Berlin,0,0.5
+germany_birkenfeld,GERMANY,Birkenfeld,0,0.42
+germany_boeblingen,GERMANY,Boeblingen,0,0.42
+germany_bonn,GERMANY,Bonn,0,0.42
+germany_bremen,GERMANY,Bremen,0,0.42
+germany_bremerhaven,GERMANY,Bremerhaven,0,0.42
+germany_butzbach,GERMANY,Butzbach,0,0.42
+germany_cologne,GERMANY,Cologne,0,0.5
+germany_darmstadt,GERMANY,Darmstadt,0,0.42
+germany_delmenhorst,GERMANY,Delmenhorst,0,0.42
+germany_duesseldorf,GERMANY,Duesseldorf,0,0.42
+germany_dulmen,GERMANY,Dulmen,0,0.42
+germany_erlangen,GERMANY,Erlangen,0,0.42
+germany_flensburg,GERMANY,Flensburg,0,0.42
+germany_frankfurt_am_main,GERMANY,Frankfurt am Main,0,0.42
+germany_friedberg,GERMANY,Friedberg,0,0.42
+germany_fuerth,GERMANY,Fuerth,0,0.42
+germany_garlstedt,GERMANY,Garlstedt,0,0.42
+germany_garmisch-partenkirchen,GERMANY,Garmisch-Partenkirchen,0,0.42
+germany_geilenkirchen,GERMANY,Geilenkirchen,0,0.42
+germany_gelnhausen,GERMANY,Gelnhausen,0,0.42
+germany_germersheim,GERMANY,Germersheim,0,0.42
+germany_giebelstadt,GERMANY,Giebelstadt,0,0.42
+germany_grafenwoehr,GERMANY,Grafenwoehr,0,0.42
+germany_grefrath,GERMANY,Grefrath,0,0.42
+germany_greven,GERMANY,Greven,0,0.42
+germany_hamburg,GERMANY,Hamburg,0,0.42
+germany_hanau,GERMANY,Hanau,0,0.42
+germany_handorf,GERMANY,Handorf,0,0.42
+germany_hannover,GERMANY,Hannover,0,0.42
+germany_heidelberg,GERMANY,Heidelberg,0,0.42
+germany_heilbronn,GERMANY,Heilbronn,0,0.42
+germany_herongen,GERMANY,Herongen,0,0.5
+germany_idar-oberstein,GERMANY,Idar-Oberstein,0,0.42
+germany_ingolstadt,GERMANY,Ingolstadt,0,0.42
+"germany_kaiserslautern,_landkreis",GERMANY,"Kaiserslautern, Landkreis",0,0.42
+germany_kalkar,GERMANY,Kalkar,0,0.5
+germany_karlsruhe,GERMANY,Karlsruhe,0,0.42
+germany_kerpen,GERMANY,Kerpen,0,0.5
+germany_kitzingen,GERMANY,Kitzingen,0,0.42
+germany_koblenz,GERMANY,Koblenz,0,0.42
+germany_leimen,GERMANY,Leimen,0,0.42
+germany_leipzig,GERMANY,Leipzig,0,0.42
+germany_ludwigsburg,GERMANY,Ludwigsburg,0,0.42
+germany_mainz,GERMANY,Mainz,0,0.42
+germany_mannheim,GERMANY,Mannheim,0,0.42
+germany_mayen,GERMANY,Mayen,0,0.42
+germany_moenchen-gladbach,GERMANY,Moenchen-Gladbach,0,0.5
+germany_muenster,GERMANY,Muenster,0,0.35
+germany_munich,GERMANY,Munich,0,0.42
+germany_nellingen,GERMANY,Nellingen,0,0.42
+germany_neubruecke,GERMANY,Neubruecke,0,0.42
+germany_nuernberg,GERMANY,Nuernberg,0,0.42
+germany_ober_ramstadt,GERMANY,Ober Ramstadt,0,0.42
+germany_oberammergau,GERMANY,Oberammergau,0,0.42
+germany_osterholz-scharmbeck,GERMANY,Osterholz-Scharmbeck,0,0.42
+germany_other,GERMANY,Other,0,0.42
+germany_pfullendorf,GERMANY,Pfullendorf,0,0.42
+germany_pirmasens,GERMANY,Pirmasens,0,0.42
+germany_rheinau,GERMANY,Rheinau,0,0.42
+germany_rheinberg,GERMANY,Rheinberg,0,0.35
+germany_schwabach,GERMANY,Schwabach,0,0.42
+germany_schwetzingen,GERMANY,Schwetzingen,0,0.42
+germany_seckenheim,GERMANY,Seckenheim,0,0.42
+germany_sembach,GERMANY,Sembach,0,0.42
+germany_stuttgart,GERMANY,Stuttgart,0,0.42
+germany_twisteden,GERMANY,Twisteden,0,0.42
+germany_vilseck,GERMANY,Vilseck,0,0.42
+germany_wahn,GERMANY,Wahn,0,0.42
+germany_wertheim,GERMANY,Wertheim,0,0.42
+germany_wiesbaden,GERMANY,Wiesbaden,0,0.42
+germany_worms,GERMANY,Worms,0,0.42
+germany_wuerzburg,GERMANY,Wuerzburg,0,0.42
+germany_zirndorf,GERMANY,Zirndorf,0,0.42
+germany_zweibrucken,GERMANY,Zweibrucken,0,0.42
+ghana_accra,GHANA,Accra,0.2,0.8
+ghana_other,GHANA,Other,0.2,0.8
+greece_argyroupolis,GREECE,Argyroupolis,0,0.3
+greece_athens,GREECE,Athens,0,0.3
+greece_elefsis,GREECE,Elefsis,0,0.3
+greece_ellinikon,GREECE,Ellinikon,0,0.3
+greece_iraklion_(crete),GREECE,Iraklion (Crete),0,0.3
+greece_mt._hortiatis,GREECE,Mt. Hortiatis,0,0.3
+greece_mt._parnis,GREECE,Mt. Parnis,0,0.3
+greece_mt._pateras,GREECE,Mt. Pateras,0,0.3
+greece_nea_makri,GREECE,Nea Makri,0,0.3
+greece_other,GREECE,Other,0,0.25
+greece_perivolaki,GREECE,Perivolaki,0,0.3
+greece_piraeus,GREECE,Piraeus,0,0.3
+greece_souda_bay_(crete),GREECE,Souda Bay (Crete),0,0.3
+greece_tanagra,GREECE,Tanagra,0,0.3
+greece_thessaloniki,GREECE,Thessaloniki,0,0.3
+greenland_nuuk,GREENLAND,Nuuk,0.25,0.7
+greenland_other,GREENLAND,Other,0.25,0
+grenada_grenada,GRENADA,Grenada,0.1,0.25
+grenada_st._george's,GRENADA,St. George's,0.1,0.25
+guatemala_guatemala_city,GUATEMALA,Guatemala City,0.15,0.2
+guatemala_other,GUATEMALA,Other,0.2,0.2
+guinea_conakry,GUINEA,Conakry,0.35,0.8
+guinea_other,GUINEA,Other,0.35,0.8
+guinea-bissau_bissau,GUINEA-BISSAU,Bissau,0,0
+guinea-bissau_other,GUINEA-BISSAU,Other,0.25,0
+guyana_georgetown,GUYANA,Georgetown,0.25,0.15
+guyana_other,GUYANA,Other,0.25,0.15
+haiti_other,HAITI,Other,0.35,0.7
+haiti_petionville,HAITI,Petionville,0.35,0.7
+haiti_port-au-prince,HAITI,Port-au-Prince,0.35,0.7
+holy_see_holy_see,HOLY SEE,Holy See,0,0.3
+honduras_other,HONDURAS,Other,0.2,0
+honduras_san_pedro_sula,HONDURAS,San Pedro Sula,0.2,0
+honduras_tegucigalpa,HONDURAS,Tegucigalpa,0.2,0
+hong_kong_hong_kong,HONG KONG,Hong Kong,0.05,0.9
+hungary_budapest,HUNGARY,Budapest,0,0.15
+hungary_other,HUNGARY,Other,0.05,0.15
+hungary_papa,HUNGARY,Papa,0.05,0.1
+iceland_other,ICELAND,Other,0.1,0.9
+iceland_reykjavik,ICELAND,Reykjavik,0.1,0.9
+india_chennai,INDIA,Chennai,0.25,0
+india_hyderabad,INDIA,Hyderabad,0.25,0
+india_kolkata,INDIA,Kolkata,0.3,0
+india_mumbai,INDIA,Mumbai,0.25,0
+india_new_delhi,INDIA,New Delhi,0.25,0
+india_other,INDIA,Other,0.3,0
+indonesia_bandung,INDONESIA,Bandung,0.3,0
+indonesia_jakarta,INDONESIA,Jakarta,0.25,0
+indonesia_medan,INDONESIA,Medan,0.3,0
+indonesia_other,INDONESIA,Other,0.3,0
+indonesia_surabaya,INDONESIA,Surabaya,0.25,0
+iraq_baghdad,IRAQ,Baghdad,0.3,0
+iraq_baghdad_diplomatic_support_center,IRAQ,Baghdad Diplomatic Support Center,0.35,0
+iraq_basrah,IRAQ,Basrah,0.35,0
+iraq_erbil,IRAQ,Erbil,0.3,0
+iraq_erbil_diplomatic_support_center_(edsc),IRAQ,Erbil Diplomatic Support Center (EDSC),0.3,0
+iraq_other,IRAQ,Other,0.35,0
+ireland_dublin,IRELAND,Dublin,0,0.42
+ireland_limerick,IRELAND,Limerick,0,0.35
+ireland_other,IRELAND,Other,0,0.35
+ireland_shannon_area,IRELAND,Shannon Area,0,0.35
+israel_beer_sheva,ISRAEL,Beer Sheva,0.1,0.7
+israel_gaza,ISRAEL,Gaza,0,0
+israel_jerusalem,ISRAEL,Jerusalem,0.15,0.7
+israel_karmi'el,ISRAEL,Karmi'el,0.1,0.7
+israel_other,ISRAEL,Other,0.1,0.7
+israel_tel_aviv,ISRAEL,Tel Aviv,0.1,0.7
+israel_west_bank,ISRAEL,West Bank,0.15,0.7
+italy_avellino,ITALY,Avellino,0,0.25
+italy_aviano,ITALY,Aviano,0,0.25
+italy_brindisi,ITALY,Brindisi,0,0.25
+italy_catania,ITALY,Catania,0,0.2
+italy_florence,ITALY,Florence,0,0.35
+italy_gaeta,ITALY,Gaeta,0,0.25
+italy_genoa,ITALY,Genoa,0,0.3
+italy_ghedi,ITALY,Ghedi,0,0.25
+italy_gioia_tauro,ITALY,Gioia Tauro,0,0.25
+italy_la_spezia,ITALY,La Spezia,0,0.25
+italy_leghorn,ITALY,Leghorn,0,0.25
+italy_milan,ITALY,Milan,0,0.42
+italy_mount_vergine,ITALY,Mount Vergine,0,0.3
+italy_naples,ITALY,Naples,0,0.25
+italy_nettuno,ITALY,Nettuno,0,0.3
+italy_other,ITALY,Other,0,0.25
+italy_parma,ITALY,Parma,0,0.25
+italy_pisa,ITALY,Pisa,0,0.25
+italy_poggio_renatico,ITALY,Poggio Renatico,0,0.25
+italy_rome,ITALY,Rome,0,0.3
+italy_sardinia,ITALY,Sardinia,0,0.25
+italy_sigonella,ITALY,Sigonella,0,0.25
+italy_taranto,ITALY,Taranto,0,0
+italy_turin,ITALY,Turin,0,0.42
+italy_verona,ITALY,Verona,0,0.2
+italy_vicenza,ITALY,Vicenza,0,0.2
+jamaica_kingston,JAMAICA,Kingston,0.2,0.15
+jamaica_other,JAMAICA,Other,0,0.15
+japan_akashi,JAPAN,Akashi,0,0.1
+japan_akizuki,JAPAN,Akizuki,0,0.1
+japan_atsugi,JAPAN,Atsugi,0,0.1
+japan_camp_zama,JAPAN,Camp Zama,0,0.1
+japan_chiba-ken,JAPAN,Chiba-Ken,0,0.1
+japan_chitose,JAPAN,Chitose,0,0.15
+japan_fukuoka,JAPAN,Fukuoka,0,0.1
+japan_fussa,JAPAN,Fussa,0,0.1
+japan_gifu,JAPAN,Gifu,0,0.1
+japan_gotemba,JAPAN,Gotemba,0,0.05
+japan_haneda,JAPAN,Haneda,0,0.1
+japan_hiroshima,JAPAN,Hiroshima,0,0.1
+japan_itazuke,JAPAN,Itazuke,0,0.1
+japan_iwakuni,JAPAN,Iwakuni,0,0.05
+japan_kanagawa-ken,JAPAN,Kanagawa-Ken,0,0.1
+japan_komaki,JAPAN,Komaki,0,0.1
+japan_kyoto,JAPAN,Kyoto,0,0.1
+japan_machida-shi,JAPAN,Machida-Shi,0,0.1
+japan_misawa,JAPAN,Misawa,0,0.05
+japan_miyazaki_city,JAPAN,Miyazaki City,0,0.1
+japan_nagoya,JAPAN,Nagoya,0,0.1
+japan_okinawa_prefecture,JAPAN,Okinawa Prefecture,0,0
+japan_osaka-kobe,JAPAN,Osaka-Kobe,0,0.1
+japan_other,JAPAN,Other,0,0
+japan_sagamihara,JAPAN,Sagamihara,0,0.1
+japan_saitama-ken,JAPAN,Saitama-Ken,0,0.1
+japan_sapporo,JAPAN,Sapporo,0,0.1
+japan_sasebo,JAPAN,Sasebo,0,0.2
+japan_tachikawa_afb,JAPAN,Tachikawa AFB,0,0.15
+japan_tokyo_city,JAPAN,Tokyo City,0,0.15
+japan_tokyo-to,JAPAN,Tokyo-To,0,0.15
+japan_yokohama,JAPAN,Yokohama,0,0.1
+japan_yokosuka,JAPAN,Yokosuka,0,0.1
+japan_yokota,JAPAN,Yokota,0,0.15
+jordan_amman,JORDAN,Amman,0.2,0.05
+jordan_other,JORDAN,Other,0.2,0.05
+kazakhstan_almaty,KAZAKHSTAN,Almaty,0.2,0
+kazakhstan_astana,KAZAKHSTAN,Astana,0.15,0
+kazakhstan_other,KAZAKHSTAN,Other,0.15,0
+kenya_kahawa,KENYA,Kahawa,0.2,0.1
+kenya_kiambu,KENYA,Kiambu,0.2,0.1
+kenya_kihara,KENYA,Kihara,0.2,0.1
+kenya_kikuyu,KENYA,Kikuyu,0.2,0.1
+kenya_nairobi,KENYA,Nairobi,0.2,0.1
+kenya_other,KENYA,Other,0.2,0.1
+kenya_ruiru,KENYA,Ruiru,0.2,0.1
+kenya_thogoto,KENYA,Thogoto,0.2,0.1
+kiribati_kiribati,KIRIBATI,Kiribati,0,0
+"korea,_south_busan","Korea, South",Busan,0,0.1
+"korea,_south_camp_carroll","Korea, South",Camp Carroll,0.05,0.1
+"korea,_south_changwon","Korea, South",Changwon,0,0.1
+"korea,_south_chinhae","Korea, South",Chinhae,0,0.1
+"korea,_south_chunchon","Korea, South",Chunchon,0.05,0.15
+"korea,_south_k-16","Korea, South",K-16,0,0.15
+"korea,_south_kimhae","Korea, South",Kimhae,0,0.1
+"korea,_south_kimpo_airfield","Korea, South",Kimpo Airfield,0,0.15
+"korea,_south_kunsan","Korea, South",Kunsan,0.05,0.15
+"korea,_south_kwangju","Korea, South",Kwangju,0.05,0.15
+"korea,_south_munsan","Korea, South",Munsan,0.05,0.15
+"korea,_south_osan_ab","Korea, South",Osan AB,0,0.15
+"korea,_south_other","Korea, South",Other,0.05,0.15
+"korea,_south_pohang","Korea, South",Pohang,0.05,0.1
+"korea,_south_pyeongtaek","Korea, South",Pyeongtaek,0,0.15
+"korea,_south_seoul","Korea, South",Seoul,0,0.15
+"korea,_south_suwon","Korea, South",Suwon,0,0.15
+"korea,_south_taegu","Korea, South",Taegu,0,0.1
+"korea,_south_tongduchon","Korea, South",Tongduchon,0.05,0.15
+"korea,_south_uijongbu","Korea, South",Uijongbu,0.05,0.15
+"korea,_south_waegwan","Korea, South",Waegwan,0.05,0.1
+kosovo_other,KOSOVO,Other,0.25,0.1
+kosovo_pristina,KOSOVO,Pristina,0.25,0.1
+kuwait_kuwait_city,KUWAIT,Kuwait City,0.15,0.1
+kuwait_other,KUWAIT,Other,0.15,0.1
+kyrgyzstan_bishkek,KYRGYZSTAN,Bishkek,0.25,0
+kyrgyzstan_other,KYRGYZSTAN,Other,0.25,0
+laos_other,LAOS,Other,0.25,0
+laos_vientiane,LAOS,Vientiane,0.25,0
+latvia_other,LATVIA,Other,0,0.42
+latvia_riga,LATVIA,Riga,0,0.42
+lebanon_beirut,LEBANON,Beirut,0.25,0
+lebanon_other,LEBANON,Other,0.25,0
+lesotho_maseru,LESOTHO,Maseru,0.25,0
+lesotho_other,LESOTHO,Other,0.25,0
+liberia_monrovia,LIBERIA,Monrovia,0.3,0.8
+liberia_other,LIBERIA,Other,0.3,0.8
+libya_other,LIBYA,Other,0.35,0
+libya_tripoli,LIBYA,Tripoli,0.35,0
+lithuania_other,LITHUANIA,Other,0.05,0.3
+lithuania_vilnius,LITHUANIA,Vilnius,0.05,0.3
+luxembourg_luxembourg,LUXEMBOURG,Luxembourg,0,0.5
+madagascar_antananarivo,MADAGASCAR,Antananarivo,0.25,0.2
+madagascar_other,MADAGASCAR,Other,0.25,0.2
+malawi_lilongwe,MALAWI,Lilongwe,0.25,0.42
+malawi_other,MALAWI,Other,0.25,0.42
+malaysia_kuala_lumpur,MALAYSIA,Kuala Lumpur,0.1,0
+malaysia_other,MALAYSIA,Other,0.1,0
+maldives_male,MALDIVES,Male,0.2,0.3
+mali_bamako,MALI,Bamako,0.3,0.42
+mali_other,MALI,Other,0.3,0.42
+malta_malta,MALTA,Malta,0.05,0.25
+marshall_islands_kwajalein_atoll,MARSHALL ISLANDS,Kwajalein Atoll,0.1,0.5
+marshall_islands_majuro,MARSHALL ISLANDS,Majuro,0.3,0.5
+marshall_islands_other,MARSHALL ISLANDS,Other,0.1,0.42
+mauritania_nouakchott,MAURITANIA,Nouakchott,0.35,0.05
+mauritania_other,MAURITANIA,Other,0.3,0.05
+mauritius_mauritius,MAURITIUS,Mauritius,0.05,0
+mexico_ciudad_juarez,MEXICO,Ciudad Juarez,0.2,0.35
+mexico_cuernavaca,MEXICO,Cuernavaca,0,0.3
+mexico_guadalajara,MEXICO,Guadalajara,0.15,0.35
+mexico_hermosillo,MEXICO,Hermosillo,0.15,0.3
+mexico_matamoros,MEXICO,Matamoros,0.25,0.3
+mexico_mazatlan,MEXICO,Mazatlan,0.15,0.35
+mexico_merida,MEXICO,Merida,0.1,0.35
+"mexico_mexico_city,_d.f.",MEXICO,"Mexico City, D.F.",0.15,0.42
+mexico_monterrey,MEXICO,Monterrey,0.1,0.42
+mexico_nogales,MEXICO,Nogales,0.2,0.35
+mexico_nuevo_laredo,MEXICO,Nuevo Laredo,0.25,0.3
+mexico_other,MEXICO,Other,0.15,0
+mexico_tijuana,MEXICO,Tijuana,0.2,0.35
+mexico_veracruz,MEXICO,Veracruz,0,0.35
+"micronesia,_federated_states_of_chuuk","Micronesia, Federated States of",Chuuk,0.3,0
+"micronesia,_federated_states_of_kosrae","Micronesia, Federated States of",Kosrae,0.3,0
+"micronesia,_federated_states_of_other","Micronesia, Federated States of",Other,0.3,0
+"micronesia,_federated_states_of_pohnpei","Micronesia, Federated States of",Pohnpei,0.3,0.5
+"micronesia,_federated_states_of_yap","Micronesia, Federated States of",Yap,0.3,0
+moldova_chisinau,MOLDOVA,Chisinau,0.15,0.2
+moldova_other,MOLDOVA,Other,0.15,0.2
+mongolia_other,MONGOLIA,Other,0.2,0
+mongolia_ulaanbaatar,MONGOLIA,Ulaanbaatar,0.2,0
+montenegro_other,MONTENEGRO,Other,0.05,0.15
+montenegro_podgorica,MONTENEGRO,Podgorica,0.1,0.1
+morocco_casablanca,MOROCCO,Casablanca,0.15,0.2
+morocco_marrakech,MOROCCO,Marrakech,0,0.15
+morocco_other,MOROCCO,Other,0,0.05
+morocco_rabat,MOROCCO,Rabat,0.1,0.1
+morocco_tangier,MOROCCO,Tangier,0,0.15
+mozambique_maputo,MOZAMBIQUE,Maputo,0.3,0.15
+mozambique_other,MOZAMBIQUE,Other,0.3,0.15
+namibia_other,NAMIBIA,Other,0.1,0.05
+namibia_windhoek,NAMIBIA,Windhoek,0.05,0.05
+nepal_kathmandu,NEPAL,Kathmandu,0.3,0
+nepal_other,NEPAL,Other,0.3,0
+netherlands_amsterdam,NETHERLANDS,Amsterdam,0,0.35
+netherlands_brunssum,NETHERLANDS,Brunssum,0,0.35
+netherlands_coevorden,NETHERLANDS,Coevorden,0,0.35
+netherlands_heerlen,NETHERLANDS,Heerlen,0,0.35
+netherlands_hulsberg,NETHERLANDS,Hulsberg,0,0.35
+netherlands_kerkrade,NETHERLANDS,Kerkrade,0,0.35
+netherlands_landgraaf,NETHERLANDS,Landgraaf,0,0.35
+netherlands_maastricht,NETHERLANDS,Maastricht,0,0.35
+netherlands_margraten,NETHERLANDS,Margraten,0,0.35
+netherlands_other,NETHERLANDS,Other,0,0.35
+netherlands_papendrecht,NETHERLANDS,Papendrecht,0,0.35
+netherlands_rotterdam,NETHERLANDS,Rotterdam,0,0.35
+netherlands_schiphol,NETHERLANDS,Schiphol,0,0.35
+netherlands_the_hague,NETHERLANDS,The Hague,0,0.35
+new_zealand_auckland,NEW ZEALAND,Auckland,0,0.25
+new_zealand_blenheim,NEW ZEALAND,Blenheim,0,0.2
+new_zealand_christchurch,NEW ZEALAND,Christchurch,0,0.15
+new_zealand_other,NEW ZEALAND,Other,0,0.2
+new_zealand_wellington,NEW ZEALAND,Wellington,0,0.2
+nicaragua_managua,NICARAGUA,Managua,0.25,0
+nicaragua_other,NICARAGUA,Other,0.3,0
+niger_niamey,NIGER,Niamey,0.35,0.42
+niger_other,NIGER,Other,0.35,0.42
+nigeria_abuja,NIGERIA,Abuja,0.3,0
+nigeria_lagos,NIGERIA,Lagos,0.3,0
+nigeria_other,NIGERIA,Other,0.3,0
+north_macedonia_other,NORTH MACEDONIA,Other,0.15,0
+north_macedonia_skopje,NORTH MACEDONIA,Skopje,0.15,0
+norway_oslo,NORWAY,Oslo,0,0.7
+norway_other,NORWAY,Other,0,0.5
+norway_stavanger,NORWAY,Stavanger,0,0.7
+norway_tromso,NORWAY,Tromso,0.05,0.7
+oman_muscat,OMAN,Muscat,0.1,0.05
+oman_other,OMAN,Other,0.15,0.05
+oman_salalah,OMAN,Salalah,0.15,0.05
+other_foreign_localities_other_foreign_localities,OTHER FOREIGN LOCALITIES,Other Foreign Localities,0,0
+pakistan_islamabad,PAKISTAN,Islamabad,0.3,0
+pakistan_karachi,PAKISTAN,Karachi,0.35,0
+pakistan_lahore,PAKISTAN,Lahore,0.35,0
+pakistan_other,PAKISTAN,Other,0.35,0
+pakistan_peshawar,PAKISTAN,Peshawar,0.35,0
+palau_koror,PALAU,Koror,0.25,0.5
+palau_other,PALAU,Other,0.25,0.5
+panama_other,PANAMA,Other,0.05,0
+panama_panama_city,PANAMA,Panama City,0.05,0
+papua_new_guinea_other,PAPUA NEW GUINEA,Other,0.3,0.2
+papua_new_guinea_port_moresby,PAPUA NEW GUINEA,Port Moresby,0.35,0.2
+paraguay_asuncion,PARAGUAY,Asuncion,0.1,0
+paraguay_other,PARAGUAY,Other,0.1,0
+peru_lima,PERU,Lima,0.15,0.1
+peru_other,PERU,Other,0.15,0.1
+philippines_cavite,PHILIPPINES,Cavite,0.15,0
+philippines_davao_city,PHILIPPINES,Davao City,0,0
+philippines_manila,PHILIPPINES,Manila,0.15,0
+philippines_other,PHILIPPINES,Other,0.15,0
+poland_bydgoszcz,POLAND,Bydgoszcz,0,0.05
+poland_krakow,POLAND,Krakow,0,0.1
+poland_other,POLAND,Other,0,0.05
+poland_poznan,POLAND,Poznan,0,0.05
+poland_warsaw,POLAND,Warsaw,0,0.15
+portugal_alverca,PORTUGAL,Alverca,0,0.2
+portugal_lajes_field,PORTUGAL,Lajes Field,0,0.2
+portugal_lisbon,PORTUGAL,Lisbon,0,0.2
+portugal_other,PORTUGAL,Other,0,0.2
+portugal_ponta_delgada,PORTUGAL,Ponta Delgada,0.1,0.2
+qatar_al_udeid,QATAR,Al Udeid,0.1,0.25
+qatar_camp_as_sayliyah,QATAR,Camp As Sayliyah,0.1,0.25
+qatar_doha,QATAR,Doha,0.1,0.25
+qatar_other,QATAR,Other,0.15,0.25
+republic_of_the_congo_brazzaville,REPUBLIC OF THE CONGO,Brazzaville,0.3,0.8
+republic_of_the_congo_other,REPUBLIC OF THE CONGO,Other,0.3,0.8
+romania_bucharest,ROMANIA,Bucharest,0.05,0.15
+romania_cluj,ROMANIA,Cluj,0.05,0.1
+romania_constanta-mihail_kogalniceanu_ab,ROMANIA,Constanta-Mihail Kogalniceanu AB,0.05,0.1
+romania_other,ROMANIA,Other,0.05,0.1
+russia_moscow,RUSSIA,Moscow,0.35,0.25
+russia_other,RUSSIA,Other,0.2,0.25
+russia_saint_petersburg,RUSSIA,Saint Petersburg,0.2,0.05
+rwanda_kigali,RWANDA,Kigali,0.15,0
+rwanda_other,RWANDA,Other,0.15,0
+saint_kitts_and_nevis_saint_kitts_and_nevis,SAINT KITTS AND NEVIS,Saint Kitts and Nevis,0,0
+samoa_samoa,Samoa,Samoa,0.25,0.25
+sao_tome_and_principe_sao_tome_and_principe,SAO TOME AND PRINCIPE,Sao Tome and Principe,0.25,0.7
+saudi_arabia_dhahran_area,SAUDI ARABIA,Dhahran Area,0.25,0.25
+saudi_arabia_jeddah,SAUDI ARABIA,Jeddah,0.25,0.3
+saudi_arabia_other,SAUDI ARABIA,Other,0.3,0.25
+saudi_arabia_riyadh,SAUDI ARABIA,Riyadh,0.3,0.3
+senegal_dakar,SENEGAL,Dakar,0.25,0.5
+senegal_other,SENEGAL,Other,0.25,0.5
+serbia_belgrade,SERBIA,Belgrade,0.15,0.35
+serbia_other,SERBIA,Other,0.2,0.35
+seychelles_seychelles,SEYCHELLES,Seychelles,0.2,0.25
+sierra_leone_freetown,SIERRA LEONE,Freetown,0.35,0.1
+sierra_leone_other,SIERRA LEONE,Other,0.35,0.1
+singapore_singapore,SINGAPORE,Singapore,0,0.7
+sint_maarten_sint_maarten,Sint Maarten,Sint Maarten,0,0.1
+slovakia_bratislava,Slovakia,Bratislava,0,0.3
+slovakia_other,Slovakia,Other,0,0.3
+slovenia_ljubljana,SLOVENIA,Ljubljana,0,0.3
+slovenia_other,SLOVENIA,Other,0,0.3
+solomon_islands_honiara,SOLOMON ISLANDS,Honiara,0.35,0.5
+solomon_islands_other,SOLOMON ISLANDS,Other,0.35,0.5
+somalia_mogadishu,SOMALIA,Mogadishu,0.35,0
+somalia_other,SOMALIA,Other,0.35,0
+south_africa_cape_town,SOUTH AFRICA,Cape Town,0.15,0
+south_africa_durban,SOUTH AFRICA,Durban,0.15,0
+south_africa_johannesburg,SOUTH AFRICA,Johannesburg,0.2,0
+south_africa_other,SOUTH AFRICA,Other,0.15,0
+south_africa_pretoria,SOUTH AFRICA,Pretoria,0.15,0
+south_sudan_juba,SOUTH SUDAN,Juba,0.3,0.5
+south_sudan_other,SOUTH SUDAN,Other,0.3,0.5
+spain_albacete,SPAIN,Albacete,0,0.15
+spain_algeciras,SPAIN,Algeciras,0,0.15
+spain_barcelona,SPAIN,Barcelona,0,0.2
+spain_madrid,SPAIN,Madrid,0,0.2
+spain_moron,SPAIN,Moron,0,0.2
+spain_other,SPAIN,Other,0,0.2
+spain_rota,SPAIN,Rota,0,0.2
+spain_seville,SPAIN,Seville,0,0.2
+spain_valencia,SPAIN,Valencia,0,0.15
+sri_lanka_colombo,SRI LANKA,Colombo,0.15,0
+sri_lanka_other,SRI LANKA,Other,0.15,0
+st_lucia_saint_lucia,ST LUCIA,Saint Lucia,0.05,0.3
+sudan_khartoum,SUDAN,Khartoum,0.2,0.1
+sudan_other,SUDAN,Other,0.25,0.1
+suriname_other,SURINAME,Other,0.25,0.1
+suriname_paramaribo,SURINAME,Paramaribo,0.25,0.1
+sweden_other,SWEDEN,Other,0,0.35
+sweden_stockholm,SWEDEN,Stockholm,0,0.42
+switzerland_bern,SWITZERLAND,Bern,0,1.3
+switzerland_geneva,SWITZERLAND,Geneva,0,1.2
+switzerland_other,SWITZERLAND,Other,0,1.2
+syria_damascus,SYRIA,Damascus,0.35,0
+syria_other,SYRIA,Other,0.35,0
+taiwan_kaohsiung,TAIWAN,Kaohsiung,0,0.25
+taiwan_other,TAIWAN,Other,0.05,0.3
+taiwan_taipei,TAIWAN,Taipei,0,0.3
+tajikistan_dushanbe,TAJIKISTAN,Dushanbe,0.3,0
+tajikistan_other,TAJIKISTAN,Other,0.3,0
+tanzania_dar_es_salaam,TANZANIA,Dar Es Salaam,0.25,0.1
+tanzania_other,TANZANIA,Other,0.25,0.1
+thailand_bangkok,THAILAND,Bangkok,0.1,0.15
+thailand_chiang_mai,THAILAND,Chiang Mai,0.15,0.05
+thailand_other,THAILAND,Other,0.15,0.15
+thailand_udorn,THAILAND,Udorn,0.15,0.15
+timor-leste_dili,TIMOR-LESTE,Dili,0.3,0.15
+timor-leste_other,TIMOR-LESTE,Other,0.3,0.15
+togo_lome,TOGO,Lome,0.3,0.3
+togo_other,TOGO,Other,0.3,0.3
+tonga_nukualofa,TONGA,Nukualofa,0.3,0.35
+tonga_other,TONGA,Other,0.3,0.35
+trinidad_and_tobago_other,TRINIDAD AND TOBAGO,Other,0.2,0.15
+trinidad_and_tobago_port_of_spain,TRINIDAD AND TOBAGO,Port of Spain,0.2,0.15
+tunisia_carthage,TUNISIA,Carthage,0.3,0
+tunisia_other,TUNISIA,Other,0.3,0
+tunisia_tunis,TUNISIA,Tunis,0.3,0
+turkey_adana-incirlik,TURKEY,Adana-Incirlik,0.15,0
+turkey_ankara,TURKEY,Ankara,0.1,0
+turkey_gaziantep,TURKEY,Gaziantep,0.15,0
+turkey_istanbul,TURKEY,Istanbul,0.1,0
+turkey_izmir-cigli,TURKEY,Izmir-Cigli,0.1,0
+turkey_other,TURKEY,Other,0.1,0
+turkmenistan_ashgabat,TURKMENISTAN,Ashgabat,0.25,0.7
+turkmenistan_other,TURKMENISTAN,Other,0.25,0.7
+uganda_kampala,UGANDA,Kampala,0.35,0.25
+uganda_other,UGANDA,Other,0.35,0.25
+ukraine_kyiv,UKRAINE,Kyiv,0.3,0
+ukraine_lviv,UKRAINE,Lviv,0.3,0
+ukraine_other,UKRAINE,Other,0.3,0
+united_arab_emirates_abu_dhabi,UNITED ARAB EMIRATES,Abu Dhabi,0.1,0.2
+united_arab_emirates_dubai,UNITED ARAB EMIRATES,Dubai,0.05,0.2
+united_arab_emirates_other,UNITED ARAB EMIRATES,Other,0.1,0.2
+united_kingdom_alconbury,UNITED KINGDOM,Alconbury,0,0.6
+united_kingdom_aldermaston,UNITED KINGDOM,Aldermaston,0,0
+united_kingdom_bath,UNITED KINGDOM,Bath,0,0.42
+united_kingdom_belfast,UNITED KINGDOM,Belfast,0,0.6
+united_kingdom_birmingham,UNITED KINGDOM,Birmingham,0,0.5
+united_kingdom_bracknell,UNITED KINGDOM,Bracknell,0,0.6
+united_kingdom_bristol,UNITED KINGDOM,Bristol,0,0.42
+united_kingdom_brookwood,UNITED KINGDOM,Brookwood,0,0.6
+united_kingdom_brough,UNITED KINGDOM,Brough,0,0.42
+united_kingdom_cambridge,UNITED KINGDOM,Cambridge,0,0.6
+united_kingdom_caversham,UNITED KINGDOM,Caversham,0,0.6
+united_kingdom_chelmsford,UNITED KINGDOM,Chelmsford,0,0.42
+united_kingdom_cheltenham,UNITED KINGDOM,Cheltenham,0,0.42
+united_kingdom_chicksands,UNITED KINGDOM,Chicksands,0,0.42
+united_kingdom_croughton,UNITED KINGDOM,Croughton,0,0.42
+united_kingdom_dunstable,UNITED KINGDOM,Dunstable,0,0.42
+united_kingdom_edinburgh,UNITED KINGDOM,Edinburgh,0,0.5
+united_kingdom_edzell,UNITED KINGDOM,Edzell,0,0.5
+united_kingdom_fairford,UNITED KINGDOM,Fairford,0,0.42
+united_kingdom_farnborough,UNITED KINGDOM,Farnborough,0,0.6
+united_kingdom_felixstowe,UNITED KINGDOM,Felixstowe,0,0.42
+united_kingdom_ft._halstead,UNITED KINGDOM,Ft. Halstead,0,0.6
+united_kingdom_glenrothes,UNITED KINGDOM,Glenrothes,0,0.42
+united_kingdom_gloucestershire,UNITED KINGDOM,Gloucestershire,0,0
+united_kingdom_greenham_common,UNITED KINGDOM,Greenham Common,0,0.42
+united_kingdom_harrogate,UNITED KINGDOM,Harrogate,0,0.42
+united_kingdom_high_wycombe,UNITED KINGDOM,High Wycombe,0,0.6
+united_kingdom_huntingdon,UNITED KINGDOM,Huntingdon,0,0.6
+united_kingdom_hythe,UNITED KINGDOM,Hythe,0,0.42
+united_kingdom_kemble,UNITED KINGDOM,Kemble,0,0.42
+united_kingdom_lakenheath,UNITED KINGDOM,Lakenheath,0,0.42
+united_kingdom_liverpool,UNITED KINGDOM,Liverpool,0,0.5
+united_kingdom_london,UNITED KINGDOM,London,0,0.5
+united_kingdom_loudwater,UNITED KINGDOM,Loudwater,0,0.6
+united_kingdom_menwith_hill,UNITED KINGDOM,Menwith Hill,0,0.42
+united_kingdom_mildenhall,UNITED KINGDOM,Mildenhall,0,0.42
+united_kingdom_molesworth,UNITED KINGDOM,Molesworth,0,0.6
+united_kingdom_nottingham,UNITED KINGDOM,Nottingham,0,0.5
+united_kingdom_other,UNITED KINGDOM,Other,0,0.35
+united_kingdom_oxfordshire,UNITED KINGDOM,Oxfordshire,0,0.42
+united_kingdom_plymouth,UNITED KINGDOM,Plymouth,0,0.42
+united_kingdom_portsmouth,UNITED KINGDOM,Portsmouth,0,0.42
+united_kingdom_reading,UNITED KINGDOM,Reading,0,0.6
+united_kingdom_rochester,UNITED KINGDOM,Rochester,0,0.6
+united_kingdom_samlesbury,UNITED KINGDOM,Samlesbury,0,0.42
+united_kingdom_southampton,UNITED KINGDOM,Southampton,0,0.6
+united_kingdom_waterbeach,UNITED KINGDOM,Waterbeach,0,0.42
+united_kingdom_welford,UNITED KINGDOM,Welford,0,0.42
+united_kingdom_west_byfleet,UNITED KINGDOM,West Byfleet,0,0.42
+united_kingdom_wiltshire,UNITED KINGDOM,Wiltshire,0,0.42
+uruguay_montevideo,URUGUAY,Montevideo,0.1,0.5
+uruguay_other,URUGUAY,Other,0,0.5
+uzbekistan_other,UZBEKISTAN,Other,0.2,0
+uzbekistan_tashkent,UZBEKISTAN,Tashkent,0.2,0
+vanuatu_port_vila,VANUATU,Port Vila,0.3,0.2
+venezuela_caracas,VENEZUELA,Caracas,0.25,0
+venezuela_other,VENEZUELA,Other,0.25,0
+vietnam_hanoi,VIETNAM,Hanoi,0.25,0
+vietnam_ho_chi_minh_city,VIETNAM,Ho Chi Minh City,0.25,0.05
+vietnam_other,VIETNAM,Other,0.25,0
+yemen_other,YEMEN,Other,0.3,0
+yemen_sanaa,YEMEN,Sanaa,0.3,0
+zambia_lusaka,ZAMBIA,Lusaka,0.2,0.05
+zambia_other,ZAMBIA,Other,0.25,0.05
+zimbabwe_harare,ZIMBABWE,Harare,0.25,0.3
+zimbabwe_other,ZIMBABWE,Other,0.25,0.3

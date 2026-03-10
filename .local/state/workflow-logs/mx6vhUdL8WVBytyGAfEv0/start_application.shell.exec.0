@@ -1,0 +1,15 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K12:39:28 PM [express] serving on port 5000
+[2m12:39:30 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "@/components/PostSearchInput" from "client/src/pages/Home.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/home/runner/workspace/client/src/pages/Home.tsx[39m:3:32
+[33m  18 |  import { useState, useMemo } from "react";
+  19 |  import { useCompensationData } from "@/hooks/use-data";
+  20 |  import { PostSearchInput } from "@/components/PostSearchInput";
+     |                                   ^
+  21 |  import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+  22 |  import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";[39m
+[1G[0K⠙[1G[0K
