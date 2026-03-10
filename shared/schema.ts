@@ -1,18 +1,34 @@
-import { sql } from "drizzle-orm";
-import { pgTable, text, varchar } from "drizzle-orm/pg-core";
-import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
-export const users = pgTable("users", {
-  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
-  username: text("username").notNull().unique(),
-  password: text("password").notNull(),
+// Define the data models parsed from the CSV files
+
+export const postSchema = z.object({
+  key: z.string(),
+  country: z.string(),
+  post: z.string(),
+  hardship: z.number(),
+  cola: z.number(),
 });
 
-export const insertUserSchema = createInsertSchema(users).pick({
-  username: true,
-  password: true,
+export type Post = z.infer<typeof postSchema>;
+
+export const fsPaySchema = z.object({
+  grade: z.number(),
+  step: z.number(),
+  base_salary: z.number(),
+  overseas_salary: z.number(),
 });
 
-export type InsertUser = z.infer<typeof insertUserSchema>;
-export type User = typeof users.$inferSelect;
+export type FSPay = z.infer<typeof fsPaySchema>;
+
+export const spendableIncomeSchema = z.object({
+  salary_floor: z.number(),
+  fs1: z.number(),
+  fs2: z.number(),
+  fs3: z.number(),
+  fs4: z.number(),
+  fs5: z.number(),
+  fs6: z.number(),
+});
+
+export type SpendableIncome = z.infer<typeof spendableIncomeSchema>;
